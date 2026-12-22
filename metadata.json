@@ -1,0 +1,8 @@
+{
+  "name": "Remix UAB Browser",
+  "description": "Universal Automation Browser — native Android browser with modular automation engine foundation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
